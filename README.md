@@ -27,14 +27,14 @@ Aprender a crear, administrar y compartir repositorios, utilizando ramas, commit
 
 ## 5. Integrantes del equipo
 
-1. Integrante 1: [Nombre completo]
-2. Integrante 2: [Nombre completo]
-3. Integrante 3: [Nombre completo]
-4. Integrante 4: [Nombre completo]
+1. Integrante 1: Antoni quinto Soto 
+2. Integrante 2: Mijael vilcarano poma
+3. Integrante 3: Jhon Nilton Sánchez Pérez
+
 
 ## 6. Flujo de trabajo
 
-El equipo utilizará ramas independientes para desarrollar cambios, commits para registrar avances y Pull Requests para revisar e integrar las contribuciones en la rama principal (main).
+y Pull Requests para revisar e integrar las contribuciones en la rama principal (main).
 
 ## 7. Actividades desarrolladas
 

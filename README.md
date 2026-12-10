@@ -29,7 +29,7 @@ Aprender a crear, administrar y compartir repositorios, utilizando ramas, commit
 
 1. Integrante 1: [Quinto Soto Antoni]
 2. Integrante 2: [Vilcarano Poma Mijael]
-3. Integrante 3: [Nombre completo]
+3. Integrante 3: [Sanches Perez Jhon Nilton]
 4. Integrante 4: [Nombre completo]
 
 ## 6. Flujo de trabajo

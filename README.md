@@ -27,8 +27,8 @@ Aprender a crear, administrar y compartir repositorios, utilizando ramas, commit
 
 ## 5. Integrantes del equipo
 
-1. Integrante 1: [Nombre completo]
-2. Integrante 2: [Nombre completo]
+1. Integrante 1: [Quinto Soto Antoni]
+2. Integrante 2: [Vilcarano Poma Mijael]
 3. Integrante 3: [Nombre completo]
 4. Integrante 4: [Nombre completo]
 
@@ -40,8 +40,8 @@ El equipo utilizará ramas independientes para desarrollar cambios, commits para
 
 - [x] Creación del repositorio público.
 - [x] Creación del archivo README.
-- [ ] Invitación de tres colaboradores con permiso Write.
-- [ ] Creación de ramas feature.
+- [x] Invitación de tres colaboradores con permiso Write.
+- [x] Creación de ramas feature.
 - [ ] Elaboración de Pull Requests.
 - [ ] Resolución de conflictos.
 - [ ] Publicación del Release v0.1.0.

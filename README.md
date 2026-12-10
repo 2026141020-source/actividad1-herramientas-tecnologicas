@@ -40,11 +40,11 @@ y Pull Requests para revisar e integrar las contribuciones en la rama principal 
 
 - [x] Creación del repositorio público.
 - [x] Creación del archivo README.
-- [ ] Invitación de tres colaboradores con permiso Write.
-- [ ] Creación de ramas feature.
-- [ ] Elaboración de Pull Requests.
-- [ ] Resolución de conflictos.
-- [ ] Publicación del Release v0.1.0.
+- [x] Invitación de tres colaboradores con permiso Write.
+- [x] Creación de ramas feature.
+- [x] Elaboración de Pull Requests.
+- [x] Resolución de conflictos.
+- [x] Publicación del Release v0.1.0.
 
 ## 8. Asignatura
 

@@ -3,7 +3,7 @@
 
 ## 1. Descripción del proyecto
 
-Este proyecto tiene como finalidad aplicar herramientas tecnológicas de colaboración y control de versiones mediante Git y GitHub, desarrollando un trabajo en equipo con participación de cuatro integrantes.
+Este proyecto tiene como finalidad aplicar herramientas tecnológicas de colaboración y control de versiones mediante Git y GitHub, desarrollando un trabajo en equipo con participación de tres integrantes.
 
 ## 2. Objetivo general
 
